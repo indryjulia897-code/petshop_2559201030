@@ -339,6 +339,7 @@ $success = $_GET['success'] ?? '';
         <p>© 2026 My Website. All rights reserved.</p>
         <p>
             <a href="#" target="_blank">Instagram</a>
+            <a href="#" target="_blank">Facebook</a>
             <a href="#" target="_blank">Tiktok</a>
             <a href="#" target="_blank">youtube</a>
         </p>
