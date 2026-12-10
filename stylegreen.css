@@ -1,0 +1,100 @@
+  .sidebar h2 {
+    margin-bottom: 10px;
+  }
+  .sidebar a {
+    display: inline-block;
+    margin: 3px;
+  }
+  .container {
+    margin: 16px;
+    padding: 18px;
+    overflow-x: auto;
+  }
+  .container > table {
+    min-width: 710px;
+  }
+
+@media (max-width: 768px) {
+  header {
+    padding: 15px;
+  }
+  nav ul {
+    gap: 12px;
+  }
+  #home {
+    padding: 90px 15px;
+  }
+  #home h2 {
+    font-size: 2rem;
+  }
+  #home p {
+    font-size: 1rem;
+  }
+  section h2 {
+    font-size: 1.6rem;
+  }
+  #profile img {
+    width: 180px;
+    height: 180px;
+  }
+  #galery ul,
+  #video ul {
+    grid-template-columns: 1fr;
+  }
+  .guestbook {
+    padding: 20px;
+  }
+}
+@media (max-width: 480px) {
+  header h1 {
+    font-size: 1.2rem;
+  }
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+  nav ul a {
+    font-size: 13px;
+  }
+  #home h2 {
+    font-size: 1.6rem;
+  }
+  #profile img {
+    width: 150px;
+    height: 150px;
+  }
+  .foto-card img {
+    height: 220px;
+  }
+  .guestbook {
+    padding: 15px;
+  }
+  .form-group input,
+  .form-group textarea {
+    padding: 12px;
+    font-size: 14px;
+  }
+  .container {
+    margin: 10px;
+    padding: 14px;
+  }
+  .container > h2 {
+    font-size: 22px;
+  }
+  .container > form {
+    padding: 15px;
+  }
+  .container .btn-cancel {
+    margin-left: 4px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  #home,
+  #profile,
+  #galery {
+    animation: none;
+  }
+}

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<!-- saved from url=(0047)http://localhost/petshop_2559201030/pemilik.php -->
+<html lang="id"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Pemilik - Petshop</title>
+    <link rel="stylesheet" href="./Data Pemilik - Petshop_files/style_theme-default.css">
+    <link rel="stylesheet" href="./Data Pemilik - Petshop_files/style.css">
+</head>
+<body>
+    <header>
+        <h1>Im@_Website</h1>
+        <nav>
+            <ul>
+                <li><a href="http://localhost/petshop_2559201030/index.php">Home</a></li>
+                <li><a href="http://localhost/petshop_2559201030/pemilik.php">Data Pemilik</a></li>
+                <li><a href="http://localhost/petshop_2559201030/petugas.php">Data Petugas</a></li>
+                <li><a href="http://localhost/petshop_2559201030/hewan.php">Data Peliharaan</a></li>
+                <li><a href="http://localhost/petshop_2559201030/kandang.php">Data Kandang</a></li>
+                <li><a href="http://localhost/petshop_2559201030/penitipan.php">Data Penitipan</a></li>
+                <li><a href="http://localhost/petshop_2559201030/pelayanan.php">Data Layanan</a></li>
+                <li><a href="http://localhost/petshop_2559201030/detail_layanan.php">Detail Layanan</a></li>
+                <li><a href="http://localhost/petshop_2559201030/pembayaran.php">Data Pembayaran</a></li>
+            </ul>
+        </nav>
+    </header>
+
+<div class="sidebar">
+    <h2>🐾 PETSHOP</h2>
+    <a href="http://localhost/petshop_2559201030/index.php">🏠 Dashboard</a>
+    <a href="http://localhost/petshop_2559201030/pemilik.php" class="active">
+        👤 Data Pemilik
+    </a>
+    <a href="http://localhost/petshop_2559201030/hewan.php">🐶 Data Hewan</a>
+    <a href="http://localhost/petshop_2559201030/kandang.php">🏠 Data Kandang</a>
+    <a href="http://localhost/petshop_2559201030/penitipan.php">📋 Data Penitipan</a>
+    <a href="http://localhost/petshop_2559201030/layanan.php">✂️ Data Layanan</a>
+    <a href="http://localhost/petshop_2559201030/detail_layanan.php">📑 Detail Layanan</a>
+    <a href="http://localhost/petshop_2559201030/pembayaran.php">💳 Data Pembayaran</a>
+</div>
+<!-- pemilik.php (lanjutan dari baris 206) -->
+<div class="container">
+    <h2>👤 Data Pemilik Hewan</h2>
+            <form method="POST" action="http://localhost/petshop_2559201030/pemilik.php">
+        <h3>
+            ➕ Tambah Data Pemilik        </h3>
+        <input type="hidden" name="csrf_token" value="858d3123940f97de139ae57223b2a94e5d4610574464f322356c276a1dcb12c4">
+        <input type="hidden" name="aksi" value="create">
+        <label>ID Pemilik:</label>
+        <input type="text" name="id_pemilik" maxlength="3" placeholder="Contoh: P01" value="" required="">
+        <label>Nama Pemilik:</label>
+        <input type="text" name="nama_pemilik" maxlength="25" placeholder="Masukkan Nama Pemilik" value="" required="">
+        <label>Alamat:</label>
+        <input type="text" name="alamat" maxlength="35" placeholder="Masukkan Alamat" value="" required="">
+        <label>No HP:</label>
+        <input type="text" name="no_hp" maxlength="13" placeholder="Contoh: 081234567890" value="" required="">
+        <button type="submit">
+            ✅ Tambah        </button>
+            </form>
+
+    <h3>📋 Daftar Pemilik Hewan</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>ID Pemilik</th>
+                <th>Nama Pemilik</th>
+                <th>Alamat</th>
+                <th>No HP</th>
+                <th>Aksi</th>
+            </tr>
+        </thead>
+        <tbody>
+                                    <tr>
+                    <td>
+                        3006                    </td>
+                    <td>
+                        indri                    </td>
+                    <td>
+                        sindang sari,lampung,utara,kotabumi                    </td>
+                    <td>
+                        082367227033                    </td>
+                    <td>
+                        <a href="http://localhost/petshop_2559201030/pemilik.php?edit=3006" class="btn-edit">
+                            Edit
+                        </a>
+                        <form method="POST" action="http://localhost/petshop_2559201030/pemilik.php" style="display:inline;" onsubmit="return confirm('Yakin ingin menghapus data pemilik ini?');">
+                            <input type="hidden" name="csrf_token" value="858d3123940f97de139ae57223b2a94e5d4610574464f322356c276a1dcb12c4">
+                            <input type="hidden" name="aksi" value="delete">
+                            <input type="hidden" name="id_pemilik" value="3006">
+                            <button type="submit" class="btn-delete">
+                                Hapus
+                            </button>
+                        </form>
+                    </td>
+                </tr>
+                            </tbody>
+    </table>
+    <a href="http://localhost/petshop_2559201030/index.php" class="btn-back">
+        ⬅️ Kembali ke Dashboard
+    </a>
+</div>
+    <footer>
+        <p>© 2026 My Website. All rights reserved.</p>
+        <p>
+            <a href="http://localhost/petshop_2559201030/pemilik.php#" target="_blank">Instagram</a>
+            <a href="http://localhost/petshop_2559201030/pemilik.php#" target="_blank">Tiktok</a>
+            <a href="http://localhost/petshop_2559201030/pemilik.php#" target="_blank">youtube</a>
+        </p>
+        <p>Contact: <a href="mailto:khusnul.khotimah@umko.ac.id">khusnul.khotimah@umko.ac.id</a></p>
+    </footer>
+
+</body></html>

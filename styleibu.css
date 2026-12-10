@@ -1,0 +1,715 @@
+
+/* =========================================
+   PETCARE SWEETY HOUSE - FLORAL GREEN
+========================================= */
+
+:root {
+    --bg: #eef7f0;
+    --bg-deep: #dceee1;
+    --surface: #ffffff;
+    --primary: #48a868;
+    --primary-hover: #388e54;
+    --green-dark: #235336;
+    --text: #274230;
+    --text-strong: #162b1d;
+    --muted: #567560;
+    --border: #c5e2ce;
+    --danger: #c94b4b;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+}
+
+/* =========================================
+   NAVBAR HOME
+========================================= */
+
+nav .wrapper {
+    max-width: 1400px;
+    margin: auto;
+    padding: 15px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+nav:not(header nav) {
+    background: var(--green-dark);
+}
+
+.Logo a {
+    color: #e6f7ec;
+    text-decoration: none;
+    font-family: Georgia, serif;
+    font-size: 27px;
+    font-weight: bold;
+}
+
+.menu ul {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 5px;
+    list-style: none;
+}
+
+.menu ul li a {
+    display: block;
+    padding: 10px;
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.menu ul li a:hover {
+    background: var(--primary);
+}
+
+/* =========================================
+   HOME
+========================================= */
+
+#Home {
+    min-height: 570px;
+    padding: 90px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: linear-gradient(
+        135deg,
+        #dceee1,
+        #f7fbf7,
+        #e5f3e9
+    );
+}
+
+#Home .home-text {
+    max-width: 850px;
+    width: 100%;
+    margin: auto;
+}
+
+#Home .welcome {
+    color: var(--primary);
+    font-size: 17px;
+    font-weight: bold;
+    letter-spacing: 5px;
+    margin-bottom: 18px;
+}
+
+#Home h1 {
+    color: var(--text-strong);
+    font-family: Georgia, serif;
+    font-size: clamp(32px, 5vw, 55px);
+    margin-bottom: 22px;
+}
+
+#Home .kata-home {
+    max-width: 620px;
+    margin: auto;
+    color: var(--muted);
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+#Home .tombol-home {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+#Home .tombol-home a {
+    display: inline-block;
+    min-width: 145px;
+    padding: 13px 28px;
+    border-radius: 30px;
+    background: var(--primary);
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+#Home .tombol-home .btn-gallery {
+    background: var(--green-dark);
+}
+
+#Home .tombol-home a:hover {
+    transform: translateY(-4px);
+}
+
+/* =========================================
+   ABOUT
+========================================= */
+
+#About {
+    padding: 80px 7%;
+    background: var(--bg);
+}
+
+#About .about-container {
+    max-width: 1150px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 50px;
+}
+
+#About .deskripsi {
+    color: var(--primary);
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+#About .about-text h2 {
+    color: var(--text-strong);
+    font-family: Georgia, serif;
+    font-size: clamp(25px, 3vw, 36px);
+    line-height: 1.3;
+    margin-bottom: 22px;
+}
+
+#About .about-text p:not(.deskripsi) {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.9;
+    text-align: justify;
+}
+
+#About .about-img {
+    max-width: 400px;
+    width: 100%;
+    margin: auto;
+}
+
+#About .about-img img {
+    display: block;
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 5px solid white;
+    box-shadow: 0 8px 22px rgba(39,66,48,0.15);
+}
+
+/* =========================================
+   GALLERY
+========================================= */
+
+#Gallery {
+    padding: 80px 7%;
+    text-align: center;
+    background: #f7fbf7;
+}
+
+#Gallery .Judul-gallery {
+    color: var(--green-dark);
+    font-family: Georgia, serif;
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+#Gallery .subjudul-gallery {
+    color: var(--muted);
+    margin-bottom: 40px;
+}
+
+#Gallery .gallery-container {
+    max-width: 1150px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+#Gallery .gallery-card {
+    background: white;
+    padding: 18px;
+    border-radius: 18px;
+    border: 1px solid var(--border);
+    box-shadow: 0 5px 18px rgba(39,66,48,0.08);
+    transition: 0.3s;
+}
+
+#Gallery .gallery-card:hover {
+    transform: translateY(-6px);
+}
+
+#Gallery .gallery-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 18px;
+}
+
+#Gallery .gallery-card h3 {
+    color: var(--green-dark);
+    margin-bottom: 12px;
+}
+
+#Gallery .gallery-card p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* =========================================
+   HALAMAN DATA / ADMIN
+========================================= */
+
+/* Header halaman data */
+
+body > header {
+    background: #f4fbf6;
+    padding: 18px 30px;
+    border-bottom: 1px solid var(--border);
+}
+
+body > header h1 {
+    color: var(--green-dark);
+    font-family: Georgia, serif;
+    font-size: 28px;
+}
+
+/* Sembunyikan menu header karena sudah ada sidebar */
+
+body > header nav {
+    display: none;
+}
+
+/* Sidebar */
+
+.sidebar {
+    position: fixed;
+    top: 85px;
+    left: 0;
+    bottom: 0;
+    width: 235px;
+    padding: 25px 15px;
+    background: var(--green-dark);
+    overflow-y: auto;
+    box-shadow: 3px 0 12px rgba(0,0,0,0.08);
+    z-index: 100;
+}
+
+.sidebar h2 {
+    color: #e6f7ec;
+    font-size: 22px;
+    margin: 5px 10px 25px;
+}
+
+.sidebar a {
+    display: block;
+    color: #e6f7ec;
+    text-decoration: none;
+    padding: 13px 15px;
+    margin-bottom: 7px;
+    border-radius: 9px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    background: var(--primary);
+    color: white;
+}
+
+/* Area konten */
+
+.container {
+    max-width: 1200px;
+    margin: 35px 35px 35px 270px;
+    padding: 30px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: 0 5px 18px rgba(39,66,48,0.08);
+    min-height: 400px;
+}
+
+.container h2 {
+    color: var(--green-dark);
+    font-size: 25px;
+    margin-bottom: 22px;
+}
+
+.container h3 {
+    color: var(--green-dark);
+    font-size: 19px;
+    margin: 25px 0 15px;
+}
+
+/* Form */
+
+.container form:not([onsubmit]) {
+    background: #f4fbf6;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 22px;
+    margin-bottom: 25px;
+}
+
+.container label {
+    display: inline-block;
+    color: var(--text);
+    font-weight: bold;
+    font-size: 14px;
+    margin: 10px 8px 7px 0;
+}
+
+.container input:not([type="hidden"]) {
+    padding: 11px 13px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: white;
+    color: var(--text);
+    font-size: 14px;
+    margin: 5px 8px 12px 0;
+    max-width: 100%;
+}
+
+.container input:focus {
+    outline: 2px solid var(--accent, #a8d8b5);
+    border-color: var(--primary);
+}
+
+.container button {
+    padding: 11px 18px;
+    border: none;
+    border-radius: 8px;
+    background: var(--primary);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.container button:hover {
+    background: var(--primary-hover);
+}
+
+/* Tabel */
+
+.container table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0 25px;
+    background: white;
+    overflow: hidden;
+}
+
+.container th {
+    background: var(--green-dark);
+    color: white;
+    padding: 14px 12px;
+    text-align: left;
+    font-size: 14px;
+}
+
+.container td {
+    padding: 13px 12px;
+    border-bottom: 1px solid var(--border);
+    font-size: 14px;
+}
+
+.container tbody tr:nth-child(even) {
+    background: #f4fbf6;
+}
+
+.container tbody tr:hover {
+    background: #e5f3e9;
+}
+
+/* Tombol aksi */
+
+.btn-edit,
+.btn-delete,
+.btn-cancel,
+.btn-back {
+    display: inline-block;
+    padding: 9px 13px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-edit {
+    background: #e0f2e5;
+    color: #235336;
+}
+
+.btn-delete {
+    background: #c94b4b !important;
+    color: white;
+}
+
+.btn-cancel {
+    background: #e5e7eb;
+    color: #374151;
+}
+
+.btn-back {
+    background: var(--green-dark);
+    color: white;
+}
+
+.btn-edit:hover,
+.btn-delete:hover,
+.btn-cancel:hover,
+.btn-back:hover {
+    opacity: 0.8;
+}
+
+/* Pesan */
+
+.alert {
+    padding: 14px 18px;
+    border-radius: 9px;
+    margin-bottom: 18px;
+    font-size: 14px;
+}
+
+.alert.success {
+    background: #dcfce7;
+    color: #166534;
+    border: 1px solid #86efac;
+}
+
+.alert.error {
+    background: #fee2e2;
+    color: #991b1b;
+    border: 1px solid #fecaca;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+    background: var(--green-dark);
+    color: #e6f7ec;
+    text-align: center;
+    padding: 30px 20px;
+    line-height: 2;
+}
+
+footer p {
+    font-size: 14px;
+}
+
+footer a {
+    color: #b9e6c5;
+    text-decoration: none;
+    margin: 0 5px;
+}
+
+footer a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+/* Footer halaman admin */
+
+body > footer {
+    margin-left: 235px;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+
+    nav .wrapper {
+        flex-direction: column;
+    }
+
+    .menu ul {
+        justify-content: center;
+    }
+
+    #About .about-container {
+        grid-template-columns: 1fr;
+    }
+
+    #Gallery .gallery-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .sidebar {
+        position: static;
+        width: 100%;
+        padding: 15px;
+    }
+
+    .sidebar a {
+        display: inline-block;
+        margin: 3px;
+    }
+
+    .container {
+        margin: 25px auto;
+        width: 94%;
+    }
+
+    body > footer {
+        margin-left: 0;
+    }
+}
+
+@media (max-width: 600px) {
+
+    #Home {
+        min-height: 460px;
+        padding: 60px 20px;
+    }
+
+    #Home h1 {
+        font-size: 34px;
+    }
+
+    #About {
+        padding: 55px 20px;
+    }
+
+    #About .about-img img {
+        height: 260px;
+    }
+
+    #Gallery {
+        padding: 55px 20px;
+    }
+
+    #Gallery .gallery-container {
+        grid-template-columns: 1fr;
+    }
+
+    .container {
+        padding: 18px;
+    }
+
+    .container table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    .container input:not([type="hidden"]) {
+        width: 100%;
+        margin-right: 0;
+    }
+
+    body > header h1 {
+        font-size: 23px;
+    }
+}
+
+/* ===== PERBAIKAN FOOTER DAN GALLERY HOME ===== */
+
+html, body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+#Gallery {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 60px 5%;
+}
+
+.gallery-container {
+    width: 100%;
+    max-width: 1400px;
+    margin: 30px auto 0;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+    align-items: stretch;
+}
+
+.gallery-card {
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.gallery-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.gallery-card h3 {
+    margin: 20px 0 10px;
+}
+
+.gallery-card p {
+    margin: 0 0 10px;
+    line-height: 1.7;
+}
+
+/* FOOTER FULL WIDTH */
+footer {
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    margin-left: 0 !important;
+    left: 0;
+    right: 0;
+    box-sizing: border-box;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .gallery-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .gallery-container {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-card img {
+        height: 220px;
+    }
+
+    footer {
+        padding: 25px 15px;
+    }
+}
