@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PETCARE SWEETY HOUSE</title>
-    <link rel="stylesheet" href="styleibu.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 

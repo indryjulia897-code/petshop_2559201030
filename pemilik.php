@@ -169,7 +169,7 @@ $success = $_GET['success'] ?? '';
     <title>Data Pemilik - Petshop</title>
     <link rel="stylesheet"
           href="css/style_theme-<?= aman($theme); ?>.css">
-    <link rel="stylesheet" href="styleibu.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>

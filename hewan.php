@@ -246,7 +246,7 @@ $selected_pemilik = $_POST['id_pemilik'] ?? ($edit_hewan['id_pemilik'] ?? '');
     <title>Data Hewan - Petshop</title>
 
     <link rel="stylesheet" href="css/style_theme-<?= aman($theme); ?>.css">
-    <link rel="stylesheet" href="styleibu.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>

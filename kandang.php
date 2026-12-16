@@ -191,18 +191,18 @@ $success = $_GET['success'] ?? '';
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Data Kandang - Petshop</title>
     <link rel="stylesheet" href="css/style_theme-<?= aman($theme); ?>.css">
-    <link rel="stylesheet" href="styleibu.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
         <h1>INDRY PETCARE</h1>
         <nav>
             <ul>
-                <li><a href="index.php">🏠Home</a></li>
-                <li><a href="pemilik.php">👤Data Pemilik</a></li>
-                <li><a href="petugas.php">🧑‍⚕️Data Petugas</a></li>
-                <li><a href="hewan.php">🐶Data Peliharaan</a></li>
-                <li><a href="kandang.php">🏠Data Kandang</a></li>
+                <li><a href="index.php">Home</a></li>
+                <li><a href="pemilik.php">Data Pemilik</a></li>
+                <li><a href="petugas.php">Data Petugas</a></li>
+                <li><a href="hewan.php">Data Peliharaan</a></li>
+                <li><a href="kandang.php">Data Kandang</a></li>
                 <li><a href="penitipan.php">Data Penitipan</a></li>
                 <li><a href="pelayanan.php">Data Layanan</a></li>
                 <li><a href="detail_layanan.php">Detail Layanan</a></li>

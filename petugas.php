@@ -157,7 +157,7 @@ $success = $_GET['success'] ?? '';
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Data Petugas - Petshop</title>
     <link rel="stylesheet" href="css/style_theme-<?= aman($theme); ?>.css">
-    <link rel="stylesheet" href="styleibu.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>

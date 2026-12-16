@@ -25,12 +25,16 @@
 
 html {
     scroll-behavior: smooth;
+    width: 100%;
 }
 
 body {
+    width: 100%;
+    min-height: 100vh;
     font-family: Arial, sans-serif;
     background: var(--bg);
     color: var(--text);
+    overflow-x: hidden;
 }
 
 /* =========================================
@@ -48,11 +52,11 @@ nav .wrapper {
 }
 
 nav:not(header nav) {
-    background: var(--green-dark);
+    background: var(--green-dark) !important;
 }
 
 .Logo a {
-    color: #e6f7ec;
+    color: #ffffff !important;
     text-decoration: none;
     font-family: Georgia, serif;
     font-size: 27px;
@@ -63,6 +67,7 @@ nav:not(header nav) {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
+    justify-content: center;
     gap: 5px;
     list-style: none;
 }
@@ -70,7 +75,7 @@ nav:not(header nav) {
 .menu ul li a {
     display: block;
     padding: 10px;
-    color: white;
+    color: white !important;
     text-decoration: none;
     font-size: 13px;
     border-radius: 20px;
@@ -78,7 +83,7 @@ nav:not(header nav) {
 }
 
 .menu ul li a:hover {
-    background: var(--primary);
+    background: var(--primary) !important;
 }
 
 /* =========================================
@@ -107,7 +112,7 @@ nav:not(header nav) {
 }
 
 #Home .welcome {
-    color: var(--primary);
+    color: var(--primary-hover) !important;
     font-size: 17px;
     font-weight: bold;
     letter-spacing: 5px;
@@ -115,7 +120,7 @@ nav:not(header nav) {
 }
 
 #Home h1 {
-    color: var(--text-strong);
+    color: var(--text-strong) !important;
     font-family: Georgia, serif;
     font-size: clamp(32px, 5vw, 55px);
     margin-bottom: 22px;
@@ -137,23 +142,32 @@ nav:not(header nav) {
     margin-top: 30px;
 }
 
-#Home .tombol-home a {
+#Home .tombol-home a,
+#Home .tombol-home a:link,
+#Home .tombol-home a:visited {
     display: inline-block;
     min-width: 145px;
     padding: 13px 28px;
     border-radius: 30px;
-    background: var(--primary);
-    color: white;
+    background: var(--primary) !important;
+    border: 2px solid var(--primary) !important;
+    color: white !important;
     font-weight: bold;
-    text-decoration: none;
+    text-decoration: none !important;
+    opacity: 1 !important;
     transition: 0.3s;
 }
 
 #Home .tombol-home .btn-gallery {
-    background: var(--green-dark);
+    background: var(--green-dark) !important;
+    border-color: var(--green-dark) !important;
+    color: white !important;
 }
 
 #Home .tombol-home a:hover {
+    background: var(--primary-hover) !important;
+    border-color: var(--primary-hover) !important;
+    color: white !important;
     transform: translateY(-4px);
 }
 
@@ -217,7 +231,7 @@ nav:not(header nav) {
 ========================================= */
 
 #Gallery {
-    padding: 80px 7%;
+    padding: 80px 5%;
     text-align: center;
     background: #f7fbf7;
 }
@@ -235,20 +249,26 @@ nav:not(header nav) {
 }
 
 #Gallery .gallery-container {
-    max-width: 1150px;
+    width: 100%;
+    max-width: 1400px;
     margin: auto;
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 25px;
 }
 
 #Gallery .gallery-card {
+    width: 100%;
     background: white;
     padding: 18px;
     border-radius: 18px;
     border: 1px solid var(--border);
     box-shadow: 0 5px 18px rgba(39,66,48,0.08);
     transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
 }
 
 #Gallery .gallery-card:hover {
@@ -256,8 +276,9 @@ nav:not(header nav) {
 }
 
 #Gallery .gallery-card img {
+    display: block;
     width: 100%;
-    height: 210px;
+    height: 220px;
     object-fit: cover;
     border-radius: 12px;
     margin-bottom: 18px;
@@ -275,34 +296,62 @@ nav:not(header nav) {
 }
 
 /* =========================================
-   HALAMAN DATA / ADMIN
+   HEADER HALAMAN DATA
 ========================================= */
 
-/* Header halaman data */
-
 body > header {
-    background: #f4fbf6;
-    padding: 18px 30px;
-    border-bottom: 1px solid var(--border);
+    width: 100%;
+    background: var(--green-dark);
+    padding: 20px 30px;
+    border-bottom: 3px solid var(--primary);
+    text-align: center;
 }
 
 body > header h1 {
-    color: var(--green-dark);
+    color: #e6f7ec;
     font-family: Georgia, serif;
     font-size: 28px;
 }
 
-/* Sembunyikan menu header karena sudah ada sidebar */
+/* Navbar halaman data */
 
 body > header nav {
-    display: none;
+    display: block;
+    margin-top: 15px;
 }
 
-/* Sidebar */
+body > header nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    list-style: none;
+}
+
+body > header nav ul li a {
+    display: block;
+    padding: 10px 13px;
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+body > header nav ul li a:hover,
+body > header nav ul li a.active {
+    background: var(--primary);
+    color: white;
+}
+
+/* =========================================
+   SIDEBAR JIKA DIGUNAKAN
+========================================= */
 
 .sidebar {
     position: fixed;
-    top: 85px;
+    top: 0;
     left: 0;
     bottom: 0;
     width: 235px;
@@ -336,11 +385,14 @@ body > header nav {
     color: white;
 }
 
-/* Area konten */
+/* =========================================
+   CONTAINER HALAMAN DATA
+========================================= */
 
 .container {
-    max-width: 1200px;
-    margin: 35px 35px 35px 270px;
+    width: calc(100% - 60px);
+    max-width: 1450px;
+    margin: 30px auto;
     padding: 30px;
     background: white;
     border: 1px solid var(--border);
@@ -353,6 +405,8 @@ body > header nav {
     color: var(--green-dark);
     font-size: 25px;
     margin-bottom: 22px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--border);
 }
 
 .container h3 {
@@ -361,42 +415,63 @@ body > header nav {
     margin: 25px 0 15px;
 }
 
-/* Form */
+/* =========================================
+   FORM DATA
+========================================= */
 
 .container form:not([onsubmit]) {
+    width: 100%;
     background: #f4fbf6;
     border: 1px solid var(--border);
     border-radius: 12px;
-    padding: 22px;
-    margin-bottom: 25px;
+    padding: 25px;
+    margin-bottom: 30px;
 }
 
 .container label {
-    display: inline-block;
+    display: block;
     color: var(--text);
     font-weight: bold;
     font-size: 14px;
-    margin: 10px 8px 7px 0;
+    margin: 12px 0 7px;
 }
 
-.container input:not([type="hidden"]) {
-    padding: 11px 13px;
+.container input:not([type="hidden"]),
+.container select {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    padding: 12px 14px;
     border: 1px solid var(--border);
     border-radius: 8px;
     background: white;
     color: var(--text);
     font-size: 14px;
-    margin: 5px 8px 12px 0;
-    max-width: 100%;
+    margin: 0 0 12px;
 }
 
-.container input:focus {
-    outline: 2px solid var(--accent, #a8d8b5);
+.container input:focus,
+.container select:focus {
+    outline: 2px solid #a8d8b5;
     border-color: var(--primary);
 }
 
+.container input[readonly] {
+    background: #edf5ef !important;
+    color: var(--muted);
+    cursor: default;
+}
+
+.container input:disabled,
+.container select:disabled {
+    background: #e8eee9;
+    cursor: not-allowed;
+}
+
+/* Tombol form */
+
 .container button {
-    padding: 11px 18px;
+    padding: 11px 20px;
     border: none;
     border-radius: 8px;
     background: var(--primary);
@@ -410,28 +485,37 @@ body > header nav {
     background: var(--primary-hover);
 }
 
-/* Tabel */
+.container button:disabled {
+    background: #aab8ad;
+    cursor: not-allowed;
+}
+
+/* =========================================
+   TABEL DATA
+========================================= */
 
 .container table {
     width: 100%;
     border-collapse: collapse;
     margin: 15px 0 25px;
     background: white;
-    overflow: hidden;
 }
 
 .container th {
     background: var(--green-dark);
     color: white;
     padding: 14px 12px;
-    text-align: left;
-    font-size: 14px;
+    text-align: center;
+    font-size: 13px;
+    white-space: nowrap;
 }
 
 .container td {
     padding: 13px 12px;
     border-bottom: 1px solid var(--border);
-    font-size: 14px;
+    font-size: 13px;
+    text-align: center;
+    vertical-align: middle;
 }
 
 .container tbody tr:nth-child(even) {
@@ -442,7 +526,9 @@ body > header nav {
     background: #e5f3e9;
 }
 
-/* Tombol aksi */
+/* =========================================
+   TOMBOL AKSI
+========================================= */
 
 .btn-edit,
 .btn-delete,
@@ -456,6 +542,7 @@ body > header nav {
     font-weight: bold;
     border: none;
     cursor: pointer;
+    transition: 0.3s;
 }
 
 .btn-edit {
@@ -464,7 +551,7 @@ body > header nav {
 }
 
 .btn-delete {
-    background: #c94b4b !important;
+    background: var(--danger) !important;
     color: white;
 }
 
@@ -485,7 +572,9 @@ body > header nav {
     opacity: 0.8;
 }
 
-/* Pesan */
+/* =========================================
+   ALERT
+========================================= */
 
 .alert {
     padding: 14px 18px;
@@ -511,11 +600,14 @@ body > header nav {
 ========================================= */
 
 footer {
+    width: 100%;
     background: var(--green-dark);
     color: #e6f7ec;
     text-align: center;
     padding: 30px 20px;
     line-height: 2;
+    box-sizing: border-box;
+    margin: 0;
 }
 
 footer p {
@@ -533,14 +625,8 @@ footer a:hover {
     text-decoration: underline;
 }
 
-/* Footer halaman admin */
-
-body > footer {
-    margin-left: 235px;
-}
-
 /* =========================================
-   RESPONSIVE
+   RESPONSIVE TABLET
 ========================================= */
 
 @media (max-width: 900px) {
@@ -558,7 +644,7 @@ body > footer {
     }
 
     #Gallery .gallery-container {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
     .sidebar {
@@ -573,14 +659,15 @@ body > footer {
     }
 
     .container {
+        width: 95%;
         margin: 25px auto;
-        width: 94%;
-    }
-
-    body > footer {
-        margin-left: 0;
+        padding: 22px;
     }
 }
+
+/* =========================================
+   RESPONSIVE HP
+========================================= */
 
 @media (max-width: 600px) {
 
@@ -609,8 +696,31 @@ body > footer {
         grid-template-columns: 1fr;
     }
 
+    #Gallery .gallery-card img {
+        height: 220px;
+    }
+
+    body > header {
+        padding: 18px 15px;
+    }
+
+    body > header h1 {
+        font-size: 23px;
+    }
+
+    body > header nav ul {
+        gap: 5px;
+    }
+
+    body > header nav ul li a {
+        font-size: 12px;
+        padding: 8px 10px;
+    }
+
     .container {
+        width: 95%;
         padding: 18px;
+        margin: 20px auto;
     }
 
     .container table {
@@ -619,94 +729,8 @@ body > footer {
         white-space: nowrap;
     }
 
-    .container input:not([type="hidden"]) {
-        width: 100%;
-        margin-right: 0;
-    }
-
-    body > header h1 {
-        font-size: 23px;
-    }
-}
-
-/* ===== PERBAIKAN FOOTER DAN GALLERY HOME ===== */
-
-html, body {
-    width: 100%;
-    margin: 0;
-    padding: 0;
-    overflow-x: hidden;
-}
-
-#Gallery {
-    width: 100%;
-    box-sizing: border-box;
-    padding: 60px 5%;
-}
-
-.gallery-container {
-    width: 100%;
-    max-width: 1400px;
-    margin: 30px auto 0;
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 30px;
-    align-items: stretch;
-}
-
-.gallery-card {
-    width: 100%;
-    height: 100%;
-    box-sizing: border-box;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-}
-
-.gallery-card img {
-    width: 100%;
-    height: 250px;
-    object-fit: cover;
-    border-radius: 12px;
-}
-
-.gallery-card h3 {
-    margin: 20px 0 10px;
-}
-
-.gallery-card p {
-    margin: 0 0 10px;
-    line-height: 1.7;
-}
-
-/* FOOTER FULL WIDTH */
-footer {
-    width: 100% !important;
-    max-width: none !important;
-    margin: 0 !important;
-    margin-left: 0 !important;
-    left: 0;
-    right: 0;
-    box-sizing: border-box;
-    text-align: center;
-    padding: 35px 20px;
-}
-
-/* RESPONSIVE */
-@media (max-width: 900px) {
-    .gallery-container {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-}
-
-@media (max-width: 600px) {
-    .gallery-container {
-        grid-template-columns: 1fr;
-    }
-
-    .gallery-card img {
-        height: 220px;
+    .container form:not([onsubmit]) {
+        padding: 18px;
     }
 
     footer {

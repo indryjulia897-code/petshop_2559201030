@@ -56,7 +56,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             }
 
             $stmt = $koneksi->prepare(
-                'DELETE FROM tbl_detail_layanan
+                'DELETE FROM tbl_detail_layanan_030
                  WHERE id_detail_layanan=?'
             );
 
@@ -118,7 +118,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
             $stmt = $koneksi->prepare(
                 'SELECT id_layanan, tarif_saat_transaksi
-                 FROM tbl_detail_layanan
+                 FROM tbl_detail_layanan_030
                  WHERE id_detail_layanan=?'
             );
 
@@ -144,8 +144,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         if ($edit) {
 
             $stmt = $koneksi->prepare(
-                'UPDATE tbl_detail_layanan
-                 SET `id-penitipan`=?,
+                'UPDATE tbl_detail_layanan_030
+                 SET `id_penitipan`=?,
                      id_layanan=?,
                      jumlah=?,
                      tarif_saat_transaksi=?
@@ -165,10 +165,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
             // Tambah data
             $stmt = $koneksi->prepare(
-                'INSERT INTO tbl_detail_layanan
+                'INSERT INTO tbl_detail_layanan_030
                 (
                     id_detail_layanan,
-                    `id-penitipan`,
+                    `id_penitipan`,
                     id_layanan,
                     jumlah,
                     tarif_saat_transaksi
@@ -216,10 +216,10 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST' && isset($_GET['edit'])) {
     $stmt = $koneksi->prepare(
         'SELECT
             id_detail_layanan,
-            `id-penitipan` AS id_penitipan,
+            `id_penitipan` AS id_penitipan,
             id_layanan,
             jumlah
-         FROM tbl_detail_layanan
+         FROM tbl_detail_layanan_030
          WHERE id_detail_layanan=?'
     );
 
@@ -254,17 +254,17 @@ $layanan = $koneksi->query(
      ORDER BY id_layanan'
 )->fetch_all(MYSQLI_ASSOC);
 
-// Mengambil daftar detail layanan
+// Mengambil data detail layanan
 $result = $koneksi->query(
     'SELECT
         d.id_detail_layanan,
-        d.`id-penitipan` AS id_penitipan,
+        d.`id_penitipan` AS id_penitipan,
         d.id_layanan,
         d.jumlah,
         d.tarif_saat_transaksi,
         l.`nama-layanan` AS nama_layanan,
         (d.jumlah * d.tarif_saat_transaksi) AS subtotal
-     FROM tbl_detail_layanan d
+     FROM tbl_detail_layanan_030 d
      LEFT JOIN tbl_layanan_030 l
         ON l.id_layanan = d.id_layanan
      ORDER BY d.id_detail_layanan'
@@ -290,13 +290,13 @@ $pesan_sukses = [
 
     <title>Detail Layanan - PETCARE SWEETY HOUSE</title>
 
-    <link rel="stylesheet" href="styleibu.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
 <header>
-    <h1>PETCARE SWEETY HOUSE</h1>
+    <h1>INDRY PETCARE</h1>
 
     <nav>
         <ul>

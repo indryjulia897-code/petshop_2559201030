@@ -297,7 +297,7 @@ $selected_petugas = $_POST['id_petugas'] ?? ($edit_penitipan['id_petugas'] ?? ''
     <title>Data Penitipan - Petshop</title>
 
     <link rel="stylesheet" href="css/style_theme-default.css">
-    <link rel="stylesheet" href="styleibu.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
@@ -499,17 +499,13 @@ $selected_petugas = $_POST['id_petugas'] ?? ($edit_penitipan['id_petugas'] ?? ''
 </div>
 
 <footer>
-    <p>2026 My Website. All rights reserved.</p>
-    <p>
-        <a href="#" target="_blank">Instagram</a>
-        <a href="#" target="_blank">Tiktok</a>
-        <a href="#" target="_blank">YouTube</a>
-    </p>
-    <p>
-        Contact:
-        <a href="mailto:indryjulia897@gmail.com">indryjulia897@gmail.com</a>
-    </p>
-</footer>
-
+        <p>© 2026 My Website. All rights reserved.</p>
+        <p>
+            <a href="#" target="_blank">Instagram</a>
+            <a href="#" target="_blank">Tiktok</a>
+            <a href="#" target="_blank">youtube</a>
+        </p>
+        <p>Contact: <a href="indryjulia897@gmail.com">indryjulia897@gmail.com</a></p>
+    </footer>
 </body>
 </html>
